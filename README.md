@@ -8,6 +8,8 @@ Silverstripe module to capture user emails. This also integrates with third-part
 - Active Campaign
 - Redtail CRM
 
+Testing
+
 ## Installation
 ```
 composer require werkbot/newsletter-module
